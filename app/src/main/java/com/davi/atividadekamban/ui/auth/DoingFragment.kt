@@ -1,11 +1,11 @@
-package com.davi.atividade1.ui.auth
+package com.davi.atividadekamban.ui.auth
 
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
-import com.davi.atividade1.databinding.DoingFragmentBinding
+import com.davi.atividadekamban.databinding.DoingFragmentBinding
 
 class DoingFragment: Fragment() {
     private var _binding : DoingFragmentBinding? = null

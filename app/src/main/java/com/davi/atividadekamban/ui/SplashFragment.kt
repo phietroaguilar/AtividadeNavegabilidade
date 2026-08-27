@@ -1,4 +1,4 @@
-package com.davi.atividade1.ui
+package com.davi.atividadekamban.ui
 
 import android.os.Bundle
 import android.os.Handler
@@ -8,8 +8,8 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.fragment.findNavController
-import com.davi.atividade1.R
-import com.davi.atividade1.databinding.FragmentSplashBinding
+import com.davi.atividadekamban.R
+import com.davi.atividadekamban.databinding.FragmentSplashBinding
 
 class SplashFragment  : Fragment() {
         private var _binding: FragmentSplashBinding? = null

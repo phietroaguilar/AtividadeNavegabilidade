@@ -26,6 +26,7 @@
 
         <EditText
             android:layout_width="match_parent"
+            android:id="@+id/edittextEmail"
             android:layout_height="48dp"
             android:hint="Digite seu e-mail"
             android:inputType="textEmailAddress"
@@ -41,6 +42,7 @@
         <EditText
             android:layout_width="match_parent"
             android:layout_height="48dp"
+            android:id="@+id/edittextSenha"
             android:inputType="textPassword"
             android:hint="Digite sua senha"
             android:padding="10dp"

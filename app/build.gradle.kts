@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.davi.atividade1"
+    namespace = "com.davi.atividadekamban"
     compileSdk {
         version = release(36)
     }
@@ -40,6 +40,7 @@ android {
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
+    implementation(libs.constraintlayout)
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)

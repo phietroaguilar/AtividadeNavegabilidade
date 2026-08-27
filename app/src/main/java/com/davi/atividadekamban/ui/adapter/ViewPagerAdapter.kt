@@ -1,4 +1,4 @@
-package com.davi.atividade1.ui.adapter
+package com.davi.atividadekamban.ui.adapter
 
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity

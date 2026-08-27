@@ -1,4 +1,4 @@
-package com.davi.atividade1
+package com.davi.atividadekamban
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

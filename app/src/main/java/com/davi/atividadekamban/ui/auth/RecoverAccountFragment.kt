@@ -1,12 +1,11 @@
-package com.davi.atividade1.ui.auth
+package com.davi.atividadekamban.ui.auth
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import com.davi.atividade1.R
-import com.davi.atividade1.databinding.FragmentRecoverAccountBinding
+import com.davi.atividadekamban.databinding.FragmentRecoverAccountBinding
 
 class RecoverAccountFragment : Fragment() {
 
