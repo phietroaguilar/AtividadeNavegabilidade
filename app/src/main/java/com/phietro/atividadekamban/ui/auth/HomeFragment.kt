@@ -1,13 +1,13 @@
-package com.davi.atividadekamban.ui.auth
+package com.phietro.atividadekamban.ui.auth
 
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
-import com.davi.atividadekamban.R
-import com.davi.atividadekamban.databinding.FragmentHomeBinding
-import com.davi.atividadekamban.ui.adapter.ViewPagerAdapter
+import com.phietro.atividadekamban.R
+import com.phietro.atividadekamban.databinding.FragmentHomeBinding
+import com.phietro.atividadekamban.ui.adapter.ViewPagerAdapter
 import com.google.android.material.tabs.TabLayoutMediator
 
 class HomeFragment : Fragment() {

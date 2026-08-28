@@ -1,11 +1,11 @@
-package com.davi.atividadekamban.ui.auth
+package com.phietro.atividadekamban.ui.auth
 
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
-import com.davi.atividadekamban.databinding.DoneFragmentBinding
+import com.phietro.atividadekamban.databinding.DoneFragmentBinding
 
 class DoneFragment : Fragment() {
 

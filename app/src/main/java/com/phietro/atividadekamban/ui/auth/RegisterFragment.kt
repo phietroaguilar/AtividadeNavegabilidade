@@ -1,4 +1,4 @@
-package com.davi.atividadekamban.ui.auth
+package com.phietro.atividadekamban.ui.auth
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -6,8 +6,10 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
-import com.davi.atividadekamban.databinding.FragmentRegisterBinding
-import com.davi.atividadekamban.util.initToolbar
+import com.phietro.atividadekamban.R
+import com.phietro.atividadekamban.databinding.FragmentRegisterBinding
+import com.phietro.atividadekamban.util.initToolbar
+import com.phietro.atividadekamban.util.showBottomSheet
 
 class RegisterFragment : Fragment() {
 
@@ -36,10 +38,10 @@ class RegisterFragment : Fragment() {
             if (senha.isNotBlank()){
                 Toast.makeText(requireContext(), "Tudo Ok", Toast.LENGTH_SHORT).show()
             } else{
-                Toast.makeText(requireContext(),"Preencha com uma senha!", Toast.LENGTH_SHORT).show()
+                showBottomSheet(message = R.string.password_empty_register_fragment)
             }
         } else{
-            Toast.makeText(requireContext(),"Preencha com um email válido!", Toast.LENGTH_SHORT).show()
+            showBottomSheet(message = R.string.password_empty_register_fragment)
         }
     }
 

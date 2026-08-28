@@ -1,4 +1,4 @@
-package com.davi.atividadekamban
+package com.phietro.atividadekamban
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

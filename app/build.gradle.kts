@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.davi.atividadekamban"
+    namespace = "com.phietro.atividadekamban"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.davi.atividade1"
+        applicationId = "com.phietro.atividade1"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

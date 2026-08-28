@@ -1,4 +1,4 @@
-package com.davi.atividadekamban
+package com.phietro.atividadekamban
 
 import org.junit.Test
 

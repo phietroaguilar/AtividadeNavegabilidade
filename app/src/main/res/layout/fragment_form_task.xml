@@ -17,6 +17,7 @@
         <!-- Toolbar -->
         <com.google.android.material.appbar.MaterialToolbar
             android:layout_width="match_parent"
+            android:id="@+id/toolbar"
             android:layout_height="wrap_content"
             android:paddingTop="40dp">
 
@@ -82,6 +83,7 @@
                     android:layout_height="48dp"
                     android:buttonTint="@color/black"
                     android:text="A Fazer"
+                    android:checked="true"
                     android:theme="@style/MyRadioButton"
                     android:textColor="@color/white" />
 
