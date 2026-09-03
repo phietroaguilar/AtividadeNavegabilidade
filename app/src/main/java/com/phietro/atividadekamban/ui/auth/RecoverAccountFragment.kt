@@ -5,9 +5,11 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.Toast
+import androidx.navigation.fragment.findNavController
+import com.phietro.atividadekamban.R
 import com.phietro.atividadekamban.databinding.FragmentRecoverAccountBinding
 import com.phietro.atividadekamban.util.initToolbar
+import com.phietro.atividadekamban.util.showBottomSheet
 
 class RecoverAccountFragment : Fragment() {
 
@@ -39,14 +41,18 @@ class RecoverAccountFragment : Fragment() {
 
     private fun validateData() {
         val email = binding.edittextEmail.text.toString().trim()
+        if (email.isNotBlank()) {
 
-        if (email.isNotBlank()){
-            Toast.makeText(requireContext(), "Tudo OK!", Toast.LENGTH_SHORT).show()
-        }else{
-            Toast.makeText(requireContext(), "Preencha com um email válido!", Toast.LENGTH_SHORT).show()
+            //Comentário temporário somente para testar a validação dos dados
+            findNavController().navigate(R.id.action_global_homeFragment)
+
+        } else {
+            showBottomSheet(message = R.string.email_empty)
         }
-
     }
+
+
+
 
     override fun onDestroyView() {
         super.onDestroyView()
